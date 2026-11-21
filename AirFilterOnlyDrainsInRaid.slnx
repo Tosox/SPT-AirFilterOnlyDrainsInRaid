@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AirFilterOnlyDrainsInRaid/AirFilterOnlyDrainsInRaid.csproj" />
+  <Project Path="AirFilterOnlyDrainsInRaid.Server/AirFilterOnlyDrainsInRaid.Server.csproj" />
+</Solution>

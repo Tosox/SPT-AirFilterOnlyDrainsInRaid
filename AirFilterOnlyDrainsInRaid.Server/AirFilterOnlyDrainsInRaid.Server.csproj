@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Tosox.AirFilterOnlyDrainsInRaid.Server</RootNamespace>
+    <AssemblyName>Tosox.AirFilterOnlyDrainsInRaid.Server</AssemblyName>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AssemblyTitle>$(Product)</AssemblyTitle>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="SPTarkov.Common" Version="4.1.2" />
+    <PackageReference Include="SPTarkov.DI" Version="4.1.2" />
+    <PackageReference Include="SPTarkov.Server.Core" Version="4.1.2" />
+    <PackageReference Include="SPTarkov.Reflection" Version="4.1.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyMetadata Include="ModGuid" Value="$(ModGuid)" />
+    <AssemblyMetadata Include="Name" Value="$(Product)" />
+    <AssemblyMetadata Include="Author" Value="$(Authors)" />
+    <AssemblyMetadata Include="Version" Value="$(Version)" />
+    <AssemblyMetadata Include="Url" Value="$(Company)" />
+  </ItemGroup>
+</Project>
