@@ -431,6 +431,3 @@ FodyWeavers.xsd
 Release/
 Directory.Build.local.props
 dist/
-
-# Real reference assemblies - builds without them use Stubs/ (MinRef)
-/References/

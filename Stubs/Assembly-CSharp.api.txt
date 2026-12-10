@@ -509,10 +509,10 @@ class EFT.Utilities.GetDriveTypeUtility : System.Object
   field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::IOCTL_SCSI_BASE
   field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::IOCTL_STORAGE_BASE
   field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::IOCTL_VOLUME_BASE
+  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::METHOD_BUFFERED
   field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::OPEN_EXISTING
   field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::PropertyStandardQuery
   field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::StorageDeviceSeekPenaltyProperty
-  field    System.UInt32 EFT.Utilities.GetDriveTypeUtility::uInt32
 
 class EFT.Weather.CloudinessTypeExtensions : System.Object
   field    System.Single EFT.Weather.CloudinessTypeExtensions::CLEAR_VALUE

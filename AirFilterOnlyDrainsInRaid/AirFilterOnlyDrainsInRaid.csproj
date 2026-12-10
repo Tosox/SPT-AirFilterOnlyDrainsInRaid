@@ -20,8 +20,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Reference Include="Assembly-CSharp" HintPath="..\References\Assembly-CSharp.dll" Private="false" />
-    <Reference Include="spt-reflection" HintPath="..\References\spt-reflection.dll" Private="false" />
+    <Reference Include="Assembly-CSharp" HintPath="$(SPTPath)\EscapeFromTarkov_Data\Managed\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="spt-reflection" HintPath="$(SPTPath)\BepInEx\plugins\spt\spt-reflection.dll" Private="false" />
   </ItemGroup>
 
   <Import Project="..\Stubs\MinRef.props" />

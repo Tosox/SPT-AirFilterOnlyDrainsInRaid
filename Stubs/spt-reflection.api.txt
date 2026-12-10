@@ -1,4 +1,4 @@
-// spt-reflection 4.1.1.0 - what MinRef kept for the consumers. Generated; do not edit.
+// spt-reflection 4.1.6.0 - what MinRef kept for the consumers. Generated; do not edit.
 // Not under MinRef's GPL (its LICENSE-EXCEPTION); what is kept of spt-reflection stays under its owner's terms.
 
 class Microsoft.CodeAnalysis.EmbeddedAttribute : System.Attribute

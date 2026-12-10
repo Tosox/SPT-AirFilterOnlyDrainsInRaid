@@ -9,18 +9,18 @@
 
   <!-- Every real assembly on disk: build against them, exactly as before. Any one missing: the stubs. -->
   <!-- A stub never belongs in the output (Private=false); everything else about a reference stays. -->
-  <ItemGroup Condition="!('$(MinRefUseReal)' == 'true' Or ('$(MinRefUseReal)' != 'false' And Exists(&apos;$(MSBuildThisFileDirectory)../References/Assembly-CSharp.dll&apos;) And Exists(&apos;$(MSBuildThisFileDirectory)../References/spt-reflection.dll&apos;)))">
-    <None Remove="$(MSBuildThisFileDirectory)../References/Assembly-CSharp.dll" />
-    <Content Remove="$(MSBuildThisFileDirectory)../References/Assembly-CSharp.dll" />
-    <None Remove="$(MSBuildThisFileDirectory)../References/spt-reflection.dll" />
-    <Content Remove="$(MSBuildThisFileDirectory)../References/spt-reflection.dll" />
+  <ItemGroup Condition="!('$(MinRefUseReal)' == 'true' Or ('$(MinRefUseReal)' != 'false' And Exists(&apos;$(SPTPath)\EscapeFromTarkov_Data\Managed\Assembly-CSharp.dll&apos;) And Exists(&apos;$(SPTPath)\BepInEx\plugins\spt\spt-reflection.dll&apos;)))">
+    <None Remove="$(SPTPath)\EscapeFromTarkov_Data\Managed\Assembly-CSharp.dll" />
+    <Content Remove="$(SPTPath)\EscapeFromTarkov_Data\Managed\Assembly-CSharp.dll" />
+    <None Remove="$(SPTPath)\BepInEx\plugins\spt\spt-reflection.dll" />
+    <Content Remove="$(SPTPath)\BepInEx\plugins\spt\spt-reflection.dll" />
     <Reference Update="Assembly-CSharp" HintPath="$(MSBuildThisFileDirectory)Assembly-CSharp.dll" Private="false" />
     <Reference Update="spt-reflection" HintPath="$(MSBuildThisFileDirectory)spt-reflection.dll" Private="false" />
   </ItemGroup>
 
   <!-- Set MinRefAutoRegenerate=false to stop it. A failure here is a warning, never a broken build. -->
   <Target Name="MinRefRegenerate" AfterTargets="Build"
-          Condition="('$(MinRefUseReal)' == 'true' Or ('$(MinRefUseReal)' != 'false' And Exists(&apos;$(MSBuildThisFileDirectory)../References/Assembly-CSharp.dll&apos;) And Exists(&apos;$(MSBuildThisFileDirectory)../References/spt-reflection.dll&apos;))) And '$(Configuration)' == 'Release' And '$(MinRefAutoRegenerate)' != 'false'">
+          Condition="('$(MinRefUseReal)' == 'true' Or ('$(MinRefUseReal)' != 'false' And Exists(&apos;$(SPTPath)\EscapeFromTarkov_Data\Managed\Assembly-CSharp.dll&apos;) And Exists(&apos;$(SPTPath)\BepInEx\plugins\spt\spt-reflection.dll&apos;))) And '$(Configuration)' == 'Release' And '$(MinRefAutoRegenerate)' != 'false'">
     <Exec Command="dotnet minref regenerate &quot;$(MSBuildThisFileDirectory).&quot;" ContinueOnError="true" StandardOutputImportance="low" />
   </Target>
 
