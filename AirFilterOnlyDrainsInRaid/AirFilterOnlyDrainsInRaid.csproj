@@ -23,4 +23,6 @@
     <Reference Include="Assembly-CSharp" HintPath="..\References\Assembly-CSharp.dll" Private="false" />
     <Reference Include="spt-reflection" HintPath="..\References\spt-reflection.dll" Private="false" />
   </ItemGroup>
+
+  <Import Project="..\Stubs\MinRef.props" />
 </Project>
