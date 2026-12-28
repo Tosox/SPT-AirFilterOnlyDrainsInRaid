@@ -1,30 +1,19 @@
 using BepInEx;
-using SPT.Reflection.Patching;
+using BepInEx.Unity.IL2CPP;
 using Tosox.AirFilterOnlyDrainsInRaid.Patches;
 
 namespace Tosox.AirFilterOnlyDrainsInRaid
 {
     [BepInPlugin(ModInfo.ModGuid, ModInfo.Name, ModInfo.Version)]
-    public class Plugin : BaseUnityPlugin
+    [BepInDependency("com.sptushonka.core", "~5.0.0")]
+    public class Plugin : BasePlugin
     {
-        private readonly ModulePatch[] _patches =
-        [
-            new AirFilterUpdatePatch(),
-            new AirFilterStartPatch()
-        ];
-
-        internal void Awake()
+        public override void Load()
         {
-            foreach (var patch in _patches)
-                patch.Enable();
+            new AirFilterUpdatePatch().Enable();
+            new AirFilterStartPatch().Enable();
 
-            Logger.LogInfo("Plugin loaded successfully");
-        }
-
-        internal void OnDestroy()
-        {
-            foreach (var patch in _patches)
-                patch.Disable();
+            Log.LogInfo("Plugin loaded successfully");
         }
     }
 }
